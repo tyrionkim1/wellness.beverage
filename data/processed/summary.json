@@ -1,11 +1,11 @@
 {
-  "collected": "2026-12-07",
+  "collected": "2026-12-14",
   "baseDate": "2026-11-24",
   "rawTotal": 39024,
   "count": 31840,
   "excluded": 7184,
   "singleServe": 22900,
-  "newCount": 467,
+  "newCount": 0,
   "newRule": "prev",
   "latestCreated": "2026-10-30",
   "caffeineCount": 0,
